@@ -1,10 +1,13 @@
 from typing import Dict, List, Any
 import json
-from langchain_openai import OpenAIEmbeddings
+#from langchain_openai import OpenAIEmbeddings
+from langchain_huggingface.embeddings import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
-from mcp_agent_servers.setup_openai import setup_openai
+#from mcp_agent_servers.setup_openai import setup_openai
 
-setup_openai()
+#setup_openai()
+
+embedding_model_id = "avsolatorio/GIST-all-MiniLM-L6-v2"
 
 class SkillManager:
     def __init__(self, path):
@@ -12,7 +15,7 @@ class SkillManager:
         self.skills: Dict[str, List[Any]] = {}
         self.vectordb = Chroma(
             collection_name="skill_vectordb",
-            embedding_function=OpenAIEmbeddings(),
+            embedding_function=HuggingFaceEmbeddings(model_name=embedding_model_id),
             persist_directory=self.save_path,
         )
         self.retrieval_top_k = 5
