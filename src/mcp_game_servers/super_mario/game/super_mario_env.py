@@ -126,7 +126,7 @@ class SuperMarioObs(Obs):
     def to_text(self):
         observation = ""
 
-        #self.save_state_image(self.state['image'])
+        self.save_state_image(self.state['image'])
         found_objects = self.find_objects_in_state(self.state['image'], self.object_patterns)
 
         # Mario loc
