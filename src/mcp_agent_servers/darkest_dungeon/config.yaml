@@ -2,7 +2,7 @@
 env_name: "DarkestDungeon"
 log_path: ./logs
 agent:
-  llm_name: gpt-4o-mini
+  llm_name: HuggingFaceTB/SmolLM3-3B
   # structured_output:
   #   action_inference:
   #     # JSON SCHEMA

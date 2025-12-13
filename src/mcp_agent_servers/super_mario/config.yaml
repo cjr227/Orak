@@ -2,7 +2,7 @@
 env_name: SuperMario
 log_path: ./logs
 agent:
-  llm_name: gpt-4o-mini # Qwen/Qwen2.5-7B-Instruct
+  llm_name: HuggingFaceTB/SmolLM3-3B # Qwen/Qwen2.5-7B-Instruct
   # structured_output:
   #   action_inference:
   #     # JSON SCHEMA
