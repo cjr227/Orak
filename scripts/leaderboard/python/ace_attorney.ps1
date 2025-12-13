@@ -4,7 +4,7 @@
 # "meta-llama/Llama-3.2-1B-Instruct" "meta-llama/Llama-3.2-3B-Instruct" "Qwen/Qwen2.5-3B-Instruct" "Qwen/Qwen2.5-7B-Instruct" "nvidia/Nemotron-Mini-4B-Instruct" "nvidia/Mistral-NeMo-Minitron-8B-Instruct"
 
 $game = "pwaat"
-$model = "gpt-4o-mini"
+$model = "HuggingFaceTB/SmolLM3-3B"
 $agent = "reflection_agent"
 $input_modality = "text"  # (text, image, text_image)
 $task = "multiple_choice" # (multiple_choice, cross_examination_1, cross_examination_2, cross_examination_3)

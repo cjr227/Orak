@@ -4,7 +4,7 @@
 # "meta-llama/Llama-3.2-1B-Instruct" "meta-llama/Llama-3.2-3B-Instruct" "Qwen/Qwen2.5-3B-Instruct" "Qwen/Qwen2.5-7B-Instruct" "nvidia/Nemotron-Mini-4B-Instruct" "nvidia/Mistral-NeMo-Minitron-8B-Instruct"
 
 game="her_story"
-model="gpt-4o-mini"
+model="HuggingFaceTB/SmolLM3-3B"
 agent="zeroshot_agent"
 input_modality="text" # (text, image, text_image)
 

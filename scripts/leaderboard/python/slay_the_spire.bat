@@ -12,7 +12,7 @@ REM SLMs
 REM "meta-llama/Llama-3.2-1B-Instruct" "meta-llama/Llama-3.2-3B-Instruct" "Qwen/Qwen2.5-3B-Instruct" "Qwen/Qwen2.5-7B-Instruct" "nvidia/Nemotron-Mini-4B-Instruct" "nvidia/Mistral-NeMo-Minitron-8B-Instruct"
 
 SET game=slay_the_spire
-SET model=gpt-4o-mini
+SET model=HuggingFaceTB/SmolLM3-3B
 SET agent=reflection_planning_agent
 SET input_modality=text
 

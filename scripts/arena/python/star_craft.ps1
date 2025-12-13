@@ -6,10 +6,10 @@
 game="star_craft"
 input_modality="text" # (text, image, text_image) / currently supports only "text" modality
 
-model1="gpt-4o-mini"
+model1="HuggingFaceTB/SmolLM3-3B"
 agent1="zeroshot_agent"
 
-model2="gpt-4o"
+model2="HuggingFaceTB/SmolLM3-3B"
 agent2="zeroshot_agent"
 
 python scripts/play_game_multi.py \
